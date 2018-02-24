@@ -63,12 +63,13 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Note:
 - Your should guarantee that all the new node's os should be ubuntu 16.04 LTS.
+- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
 
 ### Steps:
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-sudo ./bootstrap.py -p yourclusterconfig.yaml -a install_kubectl
+./bootstrap.py -p yourclusterconfig.yaml -a install_kubectl
 
 # Add new node from nodelist.yaml
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a add
