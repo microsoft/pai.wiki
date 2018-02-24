@@ -8,7 +8,10 @@
 
 ## Prepare the maintain-box of pai <a name="maintain_box"></a>
 
-Do everything in a docker container is recommended. So your should [install docker](https://www.docker.com/community-edition) on your host. 
+Do everything in a docker container is recommended. So your should [install docker](https://www.docker.com/community-edition) on your host first.  
+Note:
+- The host should have full network access to the pai cluster.
+- Ubuntu 16.04 LTS is recommended. Though, theoretically, other distribution should be work well too. 
 
 ```
 # clone our repo first.
