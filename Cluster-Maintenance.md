@@ -51,12 +51,16 @@ Assume you have in your maintain-box follow the steps in this [chapter](#maintai
 
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
+Assume you have in your maintain-box follow the steps in this [chapter](#maintain_box)
 
 
 ## Remove worker nodes from pai cluster <a name="remove_worker_node"></a>
+Assume you have in your maintain-box follow the steps in this [chapter](#maintain_box)
 
 
 ## Repair worker nodes in your cluster <a name="repair_worker_node"></a>
+Assume you have in your maintain-box follow the steps in this [chapter](#maintain_box)
 
 
 ## Destroy whole cluster <a name="destroy_cluster"></a> 
+Assume you have in your maintain-box follow the steps in this [chapter](#maintain_box)
