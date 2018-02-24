@@ -52,6 +52,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ### Note:
 - To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
 - In the process of initialize the pai cluster, an tool named kubectl will be installed into your maintain-box, through which you could control your cluster. For more infomation about this tool, your could refer to [kubernetes official site](https://kubernetes.io/).
+- If failed to initialize pai cluster, you should do [clean](#destroy_cluster) steps before you re-initialize the pai cluster.
 
 ### Steps:
 ```bash
@@ -62,7 +63,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box).
 
 ### Note:
-- Your should guarantee that all the new node's os should be ubuntu 16.04 LTS.
+- You should guarantee that all the new node's os should be ubuntu 16.04 LTS.
 - You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
 
 ### Steps:
