@@ -55,11 +55,25 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Steps:
 ```bash
-./bootstrap.py -p yourclusterconfig.yaml -a deploy
+./bootstrap.py -p /path/to/your/clusterconfig.yaml -a deploy
 ```
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
-Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
+Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box).
+
+### Note:
+- Your should guarantee that all the new node's os should be ubuntu 16.04 LTS.
+
+### Steps:
+```bash
+
+# If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
+sudo ./bootstrap.py -p yourclusterconfig.yaml -a install_kubectl
+
+# Add new node from nodelist.yaml
+./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a add
+```
+
 
 
 ## Remove worker nodes from pai cluster <a name="remove_worker_node"></a>
