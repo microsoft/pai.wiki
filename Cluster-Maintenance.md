@@ -8,6 +8,11 @@
 
 ## Prepare the maintain-box of pai <a name="maintain_box"></a>
 
+Do everything in a docker container is recommended. So your should [install docker](https://www.docker.com/community-edition) on your host. 
+
+```
+
+```
 
 
 ## Initialize pai cluster <a name="initialize_cluster"></a>
