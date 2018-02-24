@@ -69,7 +69,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p yourclusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
 
 # Add new node from nodelist.yaml
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a add
@@ -79,6 +79,19 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ## Remove worker nodes from pai cluster <a name="remove_worker_node"></a>
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
+
+### Note:
+- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
+
+### Steps:
+```bash
+
+# If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
+./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+
+# Add new node from nodelist.yaml
+./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a remove
+```
 
 
 ## Repair worker nodes in your cluster <a name="repair_worker_node"></a>
