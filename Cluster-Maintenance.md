@@ -11,6 +11,30 @@
 Do everything in a docker container is recommended. So your should [install docker](https://www.docker.com/community-edition) on your host. 
 
 ```
+# clone our repo first.
+https://github.com/Microsoft/pai.git
+
+# Go into the workdir.
+cd pai/kubernetes-deployment/
+
+# Build your maintain-box.
+sudo docker build -t kubernetes-deployment .
+
+# Running your maintain-box as a docker container.
+sudo docker run -itd \
+        -e COLUMNS=$COLUMNS -e LINES=$LINES -e TERM=$TERM \
+        -v /path/to/your/cluster-configuration:/cluster-configuration  \
+        -v /var/lib/docker:/varl/lib/docker \
+        -v /var/run/docker.sock:/var/run/docker.sock \
+        --pid=host \
+        --privileged=true \
+        --net=host \
+        --name=deployment \
+        kubernetes-deployment
+
+# Working in your maintain-box
+sudo docker exec -it deployment /bin/bash
+cd /pai/kubernetes-deployment
 
 ```
 
