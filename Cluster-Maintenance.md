@@ -125,6 +125,6 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
 
-# Add new node from nodelist.yaml
+# Destroy whole cluster.
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -a clean
 ```
