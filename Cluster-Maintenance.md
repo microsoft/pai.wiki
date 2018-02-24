@@ -17,7 +17,7 @@ Do everything in a docker container is recommended. So your should [install dock
 - Suggest to build the latest maintain-box every time you need to maintain your cluster. 
 
 ### Steps:
-```
+```bash
 # clone our repo first.
 git clone https://github.com/Microsoft/pai.git
 
@@ -49,6 +49,8 @@ cd /pai/kubernetes-deployment
 ## Initialize pai cluster <a name="initialize_cluster"></a>
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
 
+```bash
+```
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
