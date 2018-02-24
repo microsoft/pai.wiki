@@ -47,9 +47,13 @@ cd /pai/kubernetes-deployment
 
 
 ## Initialize pai cluster <a name="initialize_cluster"></a>
-Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
+Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box).
 
+To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
+
+### Steps
 ```bash
+./bootstrap.py -p yourclusterconfig.yaml -a deploy
 ```
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
