@@ -12,7 +12,7 @@ Do everything in a docker container is recommended. So your should [install dock
 
 ```
 # clone our repo first.
-https://github.com/Microsoft/pai.git
+git clone https://github.com/Microsoft/pai.git
 
 # Go into the workdir.
 cd pai/kubernetes-deployment/
