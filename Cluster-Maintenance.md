@@ -49,7 +49,7 @@ cd /pai/kubernetes-deployment
 ## Initialize pai cluster <a name="initialize_cluster"></a>
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box).
 
-To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
+- To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
 
 ### Steps
 ```bash
