@@ -15,7 +15,7 @@ Do everything in a docker container is recommended. So your should [install dock
 - Ubuntu 16.04 LTS is recommended. Though, theoretically, other distribution should be work well too. 
 - Prepare your [cluster-configuration](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/cluster-config-example.yaml) first.
 
-### Steps
+### Steps:
 ```
 # clone our repo first.
 git clone https://github.com/Microsoft/pai.git
