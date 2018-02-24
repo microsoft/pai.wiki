@@ -118,6 +118,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Note:
 - This method will delete all kuberentes related data of pai in your cluster.
+
+### Steps:
+
+```
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
 
