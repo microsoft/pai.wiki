@@ -49,9 +49,11 @@ cd /pai/kubernetes-deployment
 ## Initialize pai cluster <a name="initialize_cluster"></a>
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box).
 
+### Note:
 - To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
+- In the process of initialize the pai cluster, an tool named kubectl will be installed into your maintain-box, through which you could control your cluster. For more infomation about this tool, your could refer to [kubernetes official site](https://kubernetes.io/).
 
-### Steps
+### Steps:
 ```bash
 ./bootstrap.py -p yourclusterconfig.yaml -a deploy
 ```
