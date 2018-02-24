@@ -47,7 +47,7 @@ cd /pai/kubernetes-deployment
 
 
 ## Initialize pai cluster <a name="initialize_cluster"></a>
-
+Assume you have in your maintain-box follow the steps in this [chapter](#maintain_box)
 
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
