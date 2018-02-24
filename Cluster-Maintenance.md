@@ -52,7 +52,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ### Note:
 - To setup pai in your cluster, you should guarantee that all your machine's os should be ubuntu 16.04 LTS. 
 - In the process of initialize the pai cluster, an tool named kubectl will be installed into your maintain-box, through which you could control your cluster. For more infomation about this tool, your could refer to [kubernetes official site](https://kubernetes.io/).
-- If failed to initialize pai cluster, you should do [clean](#destroy_cluster) steps before you re-initialize the pai cluster.
+- If failed to initialize pai cluster, you should do [cleaning](#destroy_cluster) steps before re-initializing pai cluster.
 
 ### Steps:
 ```bash
