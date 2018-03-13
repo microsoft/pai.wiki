@@ -130,7 +130,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -a clean
 ```
 
-# etcd_fix
+## Fix crushed etcd instance <a name="etcd_fix"></a>
 If the etcd node in your cluster crushed and k8s failed to restart it. you could fix the etcd node and restart it by the following command.
 
 Note: please be sure that there is only one node (infra node container etcd) on the nodelist.
