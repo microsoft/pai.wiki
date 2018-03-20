@@ -5,7 +5,7 @@
  - [Remove worker nodes from your cluster](#remove_worker_node)
  - [Repair worker nodes in your cluster](#repair_worker_node)
  - [Destroy whole pai cluster](#destroy_cluster)
- - [Fix crushed etcd instance](#etcd_fix) 
+ - [Fix crashed etcd instance](#etcd_fix) 
 
 ## Prepare the maintain-box of pai <a name="maintain_box"></a>
 
@@ -130,8 +130,8 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ./bootstrap.py -p /path/to/your/clusterconfig.yaml -a clean
 ```
 
-## Fix crushed etcd instance <a name="etcd_fix"></a>
-If the etcd node in your cluster crushed and k8s failed to restart it. you could fix the etcd node and restart it by the following command.
+## Fix crashed etcd instance <a name="etcd_fix"></a>
+If the etcd node in your cluster crashed and k8s failed to restart it. you could fix the etcd node and restart it by the following command.
 
 Note: please be sure that there is only one node (infra node container etcd) on the nodelist.
 
