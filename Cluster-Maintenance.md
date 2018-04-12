@@ -31,7 +31,7 @@ sudo docker build -t kubernetes-deployment .
 # Running your maintain-box as a docker container.
 sudo docker run -itd \
         -e COLUMNS=$COLUMNS -e LINES=$LINES -e TERM=$TERM \
-        -v /path/to/your/cluster-configuration:/cluster-configuration  \
+        -v /path/to/configuration/directory:/cluster-configuration  \
         -v /var/lib/docker:/var/lib/docker \
         -v /var/run/docker.sock:/var/run/docker.sock \
         --pid=host \
@@ -57,7 +57,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Steps:
 ```bash
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a deploy
+./bootstrap.py -p /path/to/configuration/directory -a deploy
 ```
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
@@ -71,10 +71,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
 
 # Add new node from nodelist.yaml
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a add
+./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a add
 ```
 
 
@@ -89,10 +89,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
 
 # Remove node from nodelist.yaml
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a remove
+./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a remove
 ```
 
 
@@ -108,10 +108,10 @@ If some nodes in your cluster is unhealthy, you should repair them. The node sta
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
 
 # Repair node from nodelist.yaml
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a repair
+./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a repair
 ```
 
 ## Destroy whole cluster <a name="destroy_cluster"></a> 
@@ -124,10 +124,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ```
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
 
 # Destroy whole cluster.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a clean
+./bootstrap.py -p /path/to/configuration/directory -a clean
 ```
 
 ## Fix crashed etcd instance <a name="etcd_fix"></a>
@@ -137,8 +137,8 @@ Note: please be sure that there is only one node (infra node container etcd) on 
 
 ```
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -a install_kubectl
+./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
 
 # Destroy whole cluster.
-./bootstrap.py -p /path/to/your/clusterconfig.yaml -f /path/to/your/newnodelist.yaml -a etcdfix
+./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a etcdfix
 ```
