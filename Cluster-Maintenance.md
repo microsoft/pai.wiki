@@ -84,7 +84,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
 
 ### Note:
-- You should prepare a configuration yaml file to describe the node you want to remove. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to remove. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
 
 ### Steps:
 ```bash
@@ -103,7 +103,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 If some nodes in your cluster is unhealthy, you should repair them. The node status could be found by kubectl, kubernetes dashboard or other service.
 
 ### Note:
-- You should prepare a configuration yaml file to describe the node you want to repair. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to repair. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
 
 ### Steps:
 ```bash
