@@ -23,7 +23,7 @@ Do everything in a docker container is recommended. So your should [install dock
 git clone https://github.com/Microsoft/pai.git
 
 # Go into the workdir.
-cd pai/kubernetes-deployment/
+cd pai/service-deployment/
 
 # Build your maintain-box.
 sudo docker build -t kubernetes-deployment .
