@@ -34,6 +34,7 @@ sudo docker run -itd \
         -v /path/to/configuration/directory:/cluster-configuration  \
         -v /var/lib/docker:/var/lib/docker \
         -v /var/run/docker.sock:/var/run/docker.sock \
+        -v /hadoop/binary/path:/hadoop/binary/path \
         --pid=host \
         --privileged=true \
         --net=host \
@@ -42,7 +43,7 @@ sudo docker run -itd \
 
 # Working in your maintain-box
 sudo docker exec -it deployment /bin/bash
-cd /pai/kubernetes-deployment
+cd /pai/service-deployment
 
 ```
 
@@ -57,7 +58,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Steps:
 ```bash
-./bootstrap.py -p /path/to/configuration/directory -a deploy
+./k8sClusterManagement.py -p /path/to/configuration/directory -a deploy
 ```
 
 ## Add new worker nodes to pai cluster <a name="add_worker_new_node"></a>
@@ -65,16 +66,16 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Note:
 - You should guarantee that all the new node's os should be ubuntu 16.04 LTS.
-- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/kubernetes-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
 
 ### Steps:
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
+./k8sClusterManagement.py -p /path/to/configuration/directory -a install_kubectl
 
 # Add new node from nodelist.yaml
-./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a add
+./k8sClusterManagement.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a add
 ```
 
 
@@ -89,10 +90,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
+./k8sClusterManagement.py -p /path/to/configuration/directory -a install_kubectl
 
 # Remove node from nodelist.yaml
-./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a remove
+./k8sClusterManagement.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a remove
 ```
 
 
@@ -108,10 +109,10 @@ If some nodes in your cluster is unhealthy, you should repair them. The node sta
 ```bash
 
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
+./k8sClusterManagement.py -p /path/to/configuration/directory -a install_kubectl
 
 # Repair node from nodelist.yaml
-./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a repair
+./k8sClusterManagement.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a repair
 ```
 
 ## Destroy whole cluster <a name="destroy_cluster"></a> 
@@ -124,10 +125,10 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ```
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
+./k8sClusterManagement.py -p /path/to/configuration/directory -a install_kubectl
 
 # Destroy whole cluster.
-./bootstrap.py -p /path/to/configuration/directory -a clean
+./k8sClusterManagement.py -p /path/to/configuration/directory -a clean
 ```
 
 ## Fix crashed etcd instance <a name="etcd_fix"></a>
@@ -137,8 +138,8 @@ Note: please be sure that there is only one node (infra node container etcd) on 
 
 ```
 # If the maintain-box is new, you should install kubectl first. Or you can skip the first step.
-./bootstrap.py -p /path/to/configuration/directory -a install_kubectl
+./k8sClusterManagement.py -p /path/to/configuration/directory -a install_kubectl
 
 # Destroy whole cluster.
-./bootstrap.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a etcdfix
+./k8sClusterManagement.py -p /path/to/configuration/directory -f /path/to/your/newnodelist.yaml -a etcdfix
 ```
