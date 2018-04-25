@@ -23,7 +23,7 @@ Do everything in a docker container is recommended. So your should [install dock
 git clone https://github.com/Microsoft/pai.git
 
 # Go into the workdir.
-cd pai/service-deployment/
+cd pai/pai-management/
 
 # Build your maintain-box.
 sudo docker build -t kubernetes-deployment .
@@ -43,7 +43,7 @@ sudo docker run -itd \
 
 # Working in your maintain-box
 sudo docker exec -it deployment /bin/bash
-cd /pai/service-deployment
+cd /pai/pai-management
 
 ```
 
@@ -66,7 +66,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 
 ### Note:
 - You should guarantee that all the new node's os should be ubuntu 16.04 LTS.
-- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to add. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/pai-management/node-list-example.yaml).  
 
 ### Steps:
 ```bash
@@ -84,7 +84,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 Assume that you have in your maintain-box following the steps in this [chapter](#maintain_box)
 
 ### Note:
-- You should prepare a configuration yaml file to describe the node you want to remove. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to remove. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/pai-management/node-list-example.yaml).  
 
 ### Steps:
 ```bash
@@ -103,7 +103,7 @@ Assume that you have in your maintain-box following the steps in this [chapter](
 If some nodes in your cluster is unhealthy, you should repair them. The node status could be found by kubectl, kubernetes dashboard or other service.
 
 ### Note:
-- You should prepare a configuration yaml file to describe the node you want to repair. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/service-deployment/node-list-example.yaml).  
+- You should prepare a configuration yaml file to describe the node you want to repair. More information about the configuration file, please refer to this [link](https://github.com/Microsoft/pai/blob/master/pai-management/node-list-example.yaml).  
 
 ### Steps:
 ```bash
