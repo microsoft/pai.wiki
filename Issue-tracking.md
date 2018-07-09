@@ -11,3 +11,6 @@
     - [bug](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
     - [enhancement](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
     - [doc needed](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22doc+needed%22)
+
+3. Others
+    - [won't fix](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22won%27t+fix%22)
