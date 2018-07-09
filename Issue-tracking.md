@@ -5,7 +5,7 @@
     - [raised by customer](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22raised+by+customer%22). Will always provide feedback to our customers.
     - [uncategorized](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Auncategorized). Will need to category and prioritization.
     - [review needed](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22review+needed%22). Issue out of data or other situations.
-    - [not assinged](https://github.com/Microsoft/pai/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Aassignee). Issue should have a owner.
+    - [not assinged](https://github.com/Microsoft/pai/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Aassignee). Issue should always have a owner.
 
 2. Action required
     - [bug](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
