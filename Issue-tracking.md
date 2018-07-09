@@ -5,9 +5,9 @@
     - [raised by customer](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22raised+by+customer%22)
     - [uncategorized](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Auncategorized)
     - [review needed](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22review+needed%22)
+    - [not assinged](https://github.com/Microsoft/pai/issues?utf8=%E2%9C%93&q=is%3Aopen+is%3Aissue+no%3Aassignee)
 
 2. Action required
     - [bug](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Abug)
     - [enhancement](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
     - [doc needed](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22doc+needed%22)
-    
