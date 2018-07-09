@@ -13,4 +13,6 @@
     - [doc needed](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22doc+needed%22)
 
 3. Others
+    - [new feature](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22new+feature%22)
+    - [proposal](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3Aproposal)
     - [won't fix](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22won%27t+fix%22)
