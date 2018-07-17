@@ -1,4 +1,4 @@
-# This page is from issue tracking
+# This page is for issue tracking
 
 1. Response needed
     - [high priority](https://github.com/Microsoft/pai/issues?q=is%3Aissue+is%3Aopen+label%3A%22high+priority%22). Important, or easy to fix, or cause unknown.
