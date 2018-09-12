@@ -24,9 +24,9 @@
 | default     | Daemon Sets | zookeeper                                  | 1                 | 1               | 1                 | 1               | Guaranteed |
 | default     | Deployments | end-to-end-test-deployment                 | N/A               | N/A             | N/A               | N/A             | BestEffort |
 | default     | Deployments | grafana                                    | 1                 | 1               | N/A               | N/A             | Burstable  |
-| default     | Deployments | prometheus                                 | 10                | 10              | N/A               | N/A             | Burstable  |
+| default     | Deployments | prometheus                                 | 1                 | 1               | N/A               | N/A             | Burstable  |
 | default     | Deployments | watchdog                                   | 1                 | 1               | N/A               | N/A             | Burstable  |
-| Total       |             |                                            | 50                | 50              | 1                 | 1               |            |
+| Total       |             |                                            | 41                | 41              | 1                 | 1               |            |
 |             |             |                                            |                   |                 |                   |                 |            |
 |             |             |                                            |                   |                 |                   |                 |            |
-| Sum         |             |                                            | 55                | 57              | 5.5               | 6               |            |
+| Sum         |             |                                            | 46                | 48              | 5.5               | 6               |            |
