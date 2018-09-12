@@ -1,4 +1,4 @@
-# CPU & memory requirement for a Singlbox
+# CPU & memory requirements for a SingleBox
 
 | Namespace   | Kind        | Name                                       | Memory Requests/G | Memory Limits/G | CPU Requests/core | CPU Limits/core | QosClass   |
 |-------------|-------------|--------------------------------------------|-------------------|-----------------|-------------------|-----------------|------------|
