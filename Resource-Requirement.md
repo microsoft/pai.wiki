@@ -1,6 +1,10 @@
 # CPU & memory requirement for a Singlbox
 
-| ﻿Namespace   | Kind        | Name                                       | Memory Requests/G | Memory Limits/G | CPU Requests/core | CPU Limits/core | QosClass   | Master/Worker     |
+For SingleBox installation, we reserve 40G memory for OS and Kubernetes, memory for user jobs is `total_mem - 40g`.
+
+For cluster installation, each PAI-Worker reserve 12G memory for OS and K8S, memory for user jobs is `total_mem - 12g`.
+
+|  Namespace   | Kind        | Name                                       | Memory Requests/G | Memory Limits/G | CPU Requests/core | CPU Limits/core | QosClass   | Master/Worker     |
 |-------------|-------------|--------------------------------------------|-------------------|-----------------|-------------------|-----------------|------------|-------------------|
 | kube-system | Static Pod  | kube-scheduler                             | 1                 | 1               | 1                 | 1               | Guaranteed | Master            |
 | kube-system | Static Pod  | kube-controller-manager                    | 1                 | 1               | 1                 | 1               | Guaranteed | Master            |
