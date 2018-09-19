@@ -29,8 +29,8 @@ For cluster installation, each PAI-Worker reserve 12G memory for OS and K8S, mem
 | default     | Daemon Sets | drivers                                    | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Worker & Worker   |
 | default     | Daemon Sets | node-exporter(node-exporter, gpu-exporter) | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master & Worker   |
 | default     | Daemon Sets | hadoop-data-node                           | 1                 | 1               | N/A               | N/A             | Burstable  | Worker            |
-| default     | Daemon Sets | hadoop-node-manager                        | 6                 | 6               | N/A               | N/A             | Burstable  | Worker            |
-| Total       |             |                                            | 29.25             | 30.25           | 1                 | 1               |            |                   |
+| default     | Daemon Sets | hadoop-node-manager                        | 4                 | 4               | N/A               | N/A             | Burstable  | Worker            |
+| Total       |             |                                            | 27.25             | 28.25           | 1                 | 1               |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
-| Sum         |             |                                            | 34.25             | 37.25           | 5.5               | 6               |            |                   |
+| Sum         |             |                                            | 32.25             | 35.25           | 5.5               | 6               |            |                   |
