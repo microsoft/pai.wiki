@@ -14,14 +14,14 @@ For cluster installation, each PAI-Worker reserve 12G memory for OS and K8S, mem
 | default     | Static Pod  | etcd                                       | 1                 | 1               | 1                 | 1               | Guaranteed | Master            |
 | Total       |             |                                            | 5                 | 7               | 4.5               | 5               |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
-| default     | Daemon Sets | frameworklauncher                          | 1                 | 1               | N/A               | N/A             | Burstable  | Master            |
+| default     | Daemon Sets | frameworklauncher                          | 4                 | 4               | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | hadoop-name-node                           | 8                 | 8               | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | hadoop-jobhistory-service                  | 1                 | 2               | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | hadoop-resource-manager                    | 8                 | 8               | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | pylon                                      | 1                 | 1               | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | rest-server                                | 0.5               | 0.5             | N/A               | N/A             | Burstable  | Master            |
 | default     | Daemon Sets | webportal                                  | 0.5               | 0.5             | N/A               | N/A             | Burstable  | Master            |
-| default     | Daemon Sets | zookeeper                                  | 1                 | 1               | 1                 | 1               | Guaranteed | Master            |
+| default     | Daemon Sets | zookeeper                                  | 2                 | 2               | 1                 | 1               | Guaranteed | Master            |
 | default     | Deployments | end-to-end-test-deployment                 | N/A               | N/A             | N/A               | N/A             | BestEffort | Master            |
 | default     | Deployments | grafana                                    | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master            |
 | default     | Deployments | prometheus                                 | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master            |
@@ -30,7 +30,7 @@ For cluster installation, each PAI-Worker reserve 12G memory for OS and K8S, mem
 | default     | Daemon Sets | node-exporter(node-exporter, gpu-exporter) | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master & Worker   |
 | default     | Daemon Sets | hadoop-data-node                           | 1                 | 1               | N/A               | N/A             | Burstable  | Worker            |
 | default     | Daemon Sets | hadoop-node-manager                        | 4                 | 4               | N/A               | N/A             | Burstable  | Worker            |
-| Total       |             |                                            | 27.25             | 28.25           | 1                 | 1               |            |                   |
+| Total       |             |                                            | 31.25             | 32.25           | 1                 | 1               |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
-| Sum         |             |                                            | 32.25             | 35.25           | 5.5               | 6               |            |                   |
+| Sum         |             |                                            | 36.25             | 39.25           | 5.5               | 6               |            |                   |
