@@ -24,13 +24,13 @@ For cluster installation, each PAI-Worker reserve 12G memory for OS and K8S, mem
 | default     | Daemon Sets | zookeeper                                  | 1                 | 2               | 1                 | 1               | Guaranteed | Master            |
 | default     | Deployments | end-to-end-test-deployment                 | N/A               | N/A             | N/A               | N/A             | BestEffort | Master            |
 | default     | Deployments | grafana                                    | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master            |
-| default     | Deployments | prometheus                                 | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master            |
+| default     | Deployments | prometheus                                 | 0.25              | 10              | N/A               | N/A             | Burstable  | Master            |
 | default     | Deployments | watchdog                                   | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master (optional) |
 | default     | Daemon Sets | drivers                                    | 0.25              | 2               | N/A               | N/A             | Burstable  | Worker & Worker   |
 | default     | Daemon Sets | node-exporter(node-exporter, gpu-exporter) | 0.25              | 0.25            | N/A               | N/A             | Burstable  | Master & Worker   |
 | default     | Daemon Sets | hadoop-data-node                           | 1                 | 1               | N/A               | N/A             | Burstable  | Worker            |
 | default     | Daemon Sets | hadoop-node-manager                        | 4                 | 4               | N/A               | N/A             | Burstable  | Worker            |
-| Total       |             |                                            | 27.25             | 34           | 1                 | 1               |            |                   |
+| Total       |             |                                            | 27.25             | 43.75           | 1                 | 1               |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
 |             |             |                                            |                   |                 |                   |                 |            |                   |
-| Sum         |             |                                            | 32.25             | 41           | 5.5               | 6               |            |                   |
+| Sum         |             |                                            | 32.25             | 50.75           | 5.5               | 6               |            |                   |
