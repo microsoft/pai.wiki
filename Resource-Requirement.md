@@ -1,4 +1,4 @@
-# CPU & memory requirement for a Singlbox
+# CPU & memory requirement for a Singlebox
 
 For SingleBox installation, we reserve 40G memory for OS and Kubernetes, memory for user jobs is `total_mem - 40g`.
 
