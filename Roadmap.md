@@ -60,8 +60,8 @@ Our roadmap covers the following themes:
 - [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
 - [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
 - [ ] Aware and alert for low utilization jobs
+- [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127](https://github.com/Microsoft/pai/issues/2127)
 - [ ] GPU status summary
-- [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage
 - [ ] List all the GPUs' utilization for 1 machine 
 - [ ] As an ops, I need the capability to batch create/update/delete user accounts and share with users through their email. Related Issues: #2078, #2085, #921
 
