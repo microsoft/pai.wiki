@@ -35,6 +35,9 @@ Our roadmap covers the following themes:
   - [ ] Job debugging reservation when job failed due to users' error. [#2213](https://github.com/Microsoft/pai/issues/2213) @ydye
   - [ ] An option for user to decide whether to enable debugging reservation for the job or not. [#2214](https://github.com/Microsoft/pai/issues/2214) @ydye
   - [ ] Approach to collect the container information which is reserved for job debugging. [#2215](https://github.com/Microsoft/pai/issues/2215)
+  - [ ] Display the debugging reservation status for job in webportal [#2216](https://github.com/Microsoft/pai/issues/2216)
+  - [ ] Approach to notify users when their jobs are in debugging reservation [#2217](https://github.com/Microsoft/pai/issues/2217)
+  - [ ] Provide detail information when the job container exits. [#2218](https://github.com/Microsoft/pai/issues/2218)
 
 ## Easy to manage
 - [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
