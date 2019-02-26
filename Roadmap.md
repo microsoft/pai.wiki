@@ -22,6 +22,9 @@ Our roadmap covers the following themes:
 
 ## Easy to debug
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
+  - [ ] Job debugging reservation when job failed due to users' error. [#2213](https://github.com/Microsoft/pai/issues/2213) @ydye
+  - [ ] An option for user to decide whether to enable debugging reservation for the job or not. [#2214](https://github.com/Microsoft/pai/issues/2214) @ydye
+  - [ ] Approach to collect the container information which is reserved for job debugging. [#2215](https://github.com/Microsoft/pai/issues/2215)
 
 ## Easy to manage
 - [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
