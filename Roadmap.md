@@ -44,7 +44,7 @@ Our roadmap covers the following themes:
 - [ ] GPU status summary
 - [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage
 
-
+## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
 - [ ] End to end job event tracking/logging support
 
