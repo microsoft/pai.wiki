@@ -7,10 +7,10 @@ As always, we will listen to your feedback and adapt our plans if needed.
 
 ## Themes
 Our roadmap covers the following themes:
-* Usability: Simple and just enough UX for data scientists, researchers and students
-* Manageability: Fluent installation, upgrade and maintenance experience for IT admin
-* Operation-ability: Easy to use metrics for Operations to understand the resources usage 
-* Debugability: Easy to understand and use experience for debugging the training jobs 
+* **Usability**: Simple and just enough UX for data scientists, researchers and students
+* **Manageability**: Fluent installation, upgrade and maintenance experience for IT admin
+* **Operation-ability**: Easy to use metrics for Operations to understand the resources usage 
+* **Debugability**: Easy to understand and use experience for debugging the training jobs 
 
 ## Usability
 - [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select #2062 @debuggy @qfyin 
