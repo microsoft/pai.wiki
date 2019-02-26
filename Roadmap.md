@@ -15,7 +15,7 @@ Our roadmap covers the following themes:
 ## Usability
 - [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 - [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
-- [ ] Refine Job detail page (ticket to be created) @sunqinzheng @qfyin 
+- [ ] Refine Job detail page [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
 
 ## Debuggability
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
