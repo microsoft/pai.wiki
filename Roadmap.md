@@ -27,4 +27,4 @@ Our roadmap covers the following themes:
 - [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
 
 ## Installation and Upgrading Experience
-- [ ] Backward compatible upgrading  (ticket to be created) @hao1939
+- [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
