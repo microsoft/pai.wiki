@@ -21,6 +21,9 @@ Our roadmap covers the following themes:
 - [ ] Refine Job detail page [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
 - [ ] Provide better documentation and best practices for users
   - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
+  - [ ] best practices for checkpoint, so job could retry from the most recently progress
+- [ ] Job list view shows GPU and Task counts
+- [ ] A user home page to provide a concentrated view for all 'my' own related work.
 
 ## Easy to debug
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
@@ -35,6 +38,7 @@ Our roadmap covers the following themes:
    - [ ] User account integration with AAD
 - [ ] Run PAI on an existing Kubernetes cluster
 - [ ] Support to allocate resources for VC by quantity instead of percentage
+- [ ] HA support for OpenPAI
 
 ## Easy to operate
 - [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
@@ -43,6 +47,7 @@ Our roadmap covers the following themes:
 - [ ] Aware and alert for low utilization jobs
 - [ ] GPU status summary
 - [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage
+- [ ] List all the GPUs' utilization for 1 machine 
 
 ## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
