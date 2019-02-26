@@ -13,4 +13,13 @@ Our roadmap covers the following themes:
 * Debugability: Easy to understand and use experience for debugging the training jobs 
 
 ## Usability
+- [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select #2062 @debuggy @qfyin 
+- [ ] Provide filters for jobs list page #302 @Gerhut 
+- [ ] Refine Job detail page (ticket to be created) @sunqinzheng @qfyin 
+
+## Manageability
+- [ ] Detect and alert for unhealthy GPU #2192 @mzmssg @xudifsd 
+- [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal #2128 @xudifsd
+- [ ] Team wise storage management support #2204 @ydye @wangdian  
+
 
