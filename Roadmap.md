@@ -21,7 +21,7 @@ Our roadmap covers the following themes:
 - [ ] Better Job Debugging Experience for End Users #2210 @ydye
 
 ## Manageability
-- [ ] Detect and alert for unhealthy GPU #2192 @mzmssg @xudifsd 
+- [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
 - [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal #2128 @xudifsd
 - [ ] Team wise storage management support #2204 @ydye @wangdian  
 - [ ] Display resource utility per vc/queue metrics in grafana #2208 @xudifsd
