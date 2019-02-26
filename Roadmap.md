@@ -19,6 +19,8 @@ Our roadmap covers the following themes:
 - [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 - [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 - [ ] Refine Job detail page [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
+- [ ] Provide better documentation and best practices for users
+  - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: @2073, #906
 
 ## Easy to debug
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
@@ -29,10 +31,21 @@ Our roadmap covers the following themes:
 ## Easy to manage
 - [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
 - [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
+- [ ] User account integration with Account System
+   - [ ] User account integration with AAD
+- [ ] Run PAI on an existing Kubernetes cluster
+- [ ] Support to allocate resources for VC by quantity instead of percentage
 
 ## Easy to operate
 - [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
 - [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
 - [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
+- [ ] Aware and alert for low utilization jobs
+- [ ] GPU status summary
+- [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage
+
+
+In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
+- [ ] End to end job event tracking/logging support
 
 
