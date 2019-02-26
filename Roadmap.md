@@ -18,12 +18,17 @@ Our roadmap covers the following themes:
 ## Easy to use
 - [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 - [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
-- [ ] Refine Job detail page [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
+- [ ] Refine Job detail page 
+  - [ ] 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
+  - [ ] Tensorboard direct link option in job page
 - [ ] Provide better documentation and best practices for users
+  - [ ] How to use NFS as PAI's storage
   - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
   - [ ] best practices for checkpoint, so job could retry from the most recently progress
 - [ ] Job list view shows GPU and Task counts
 - [ ] A user home page to provide a concentrated view for all 'my' own related work.
+- [ ] PAIShare and Marketplace scenarios
+- [ ] As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
 
 ## Easy to debug
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
@@ -34,11 +39,18 @@ Our roadmap covers the following themes:
 ## Easy to manage
 - [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
 - [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
-- [ ] User account integration with Account System
+- [ ] Role based access control
    - [ ] User account integration with AAD
-- [ ] Run PAI on an existing Kubernetes cluster
+- [ ] GPU scheduling with priority
+- [ ] Per job preemption choice
+- [ ] PAI everywhere
+   - [ ] Run PAI on an existing Kubernetes cluster
 - [ ] Support to allocate resources for VC by quantity instead of percentage
 - [ ] HA support for OpenPAI
+- [ ] Cluster auto maintainance
+- [ ] A complete story for storage supports
+- [ ] As a running service, we should not expose too much info to unknown users before login.
+- [ ] Machine auto-maintenance
 
 ## Easy to operate
 - [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
@@ -48,6 +60,7 @@ Our roadmap covers the following themes:
 - [ ] GPU status summary
 - [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage
 - [ ] List all the GPUs' utilization for 1 machine 
+- [ ] As an ops, I need the capability to batch create/update/delete user accounts and share with users through their email. Related Issues: #2078, #2085, #921
 
 ## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
