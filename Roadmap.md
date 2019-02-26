@@ -20,7 +20,7 @@ Our roadmap covers the following themes:
 - [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 - [ ] Refine Job detail page [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
 - [ ] Provide better documentation and best practices for users
-  - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: @2073, #906
+  - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
 
 ## Easy to debug
 - [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
