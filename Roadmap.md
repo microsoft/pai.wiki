@@ -13,18 +13,18 @@ Our roadmap covers the following themes:
 * **Debugability**: Easy to understand and use experience for debugging the training jobs 
 
 ## Usability
-- [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select #2062 @debuggy @qfyin 
-- [ ] Provide filters for jobs list page #302 @Gerhut 
+- [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
+- [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 - [ ] Refine Job detail page (ticket to be created) @sunqinzheng @qfyin 
 
 ## Debuggability
-- [ ] Better Job Debugging Experience for End Users #2210 @ydye
+- [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
 
 ## Manageability
 - [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
-- [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal #2128 @xudifsd
-- [ ] Team wise storage management support #2204 @ydye @wangdian  
-- [ ] Display resource utility per vc/queue metrics in grafana #2208 @xudifsd
+- [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
+- [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
+- [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
 
 ## Installation and Upgrading Experience
 - [ ] Backward compatible upgrading  (ticket to be created) @hao1939
