@@ -17,10 +17,14 @@ Our roadmap covers the following themes:
 - [ ] Provide filters for jobs list page #302 @Gerhut 
 - [ ] Refine Job detail page (ticket to be created) @sunqinzheng @qfyin 
 
+## Debuggability
+- [ ] Better Job Debugging Experience for End Users #2210 @ydye
+
 ## Manageability
 - [ ] Detect and alert for unhealthy GPU #2192 @mzmssg @xudifsd 
 - [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal #2128 @xudifsd
 - [ ] Team wise storage management support #2204 @ydye @wangdian  
+- [ ] Display resource utility per vc/queue metrics in grafana #2208 @xudifsd
 
-## Debuggability
-- [ ] Better Job Debugging Experience for End Users #2210 @ydye
+## Installation and Upgrading Experience
+- [ ] Backward compatible upgrading  (ticket to be created) @hao1939
