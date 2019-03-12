@@ -18,7 +18,7 @@ Our roadmap covers the following themes:
 
 
 ## Easy to use
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 * Refine Job detail page 
   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
@@ -42,33 +42,33 @@ Our roadmap covers the following themes:
     *  Provide detail information when the job container exits. [#2218](https://github.com/Microsoft/pai/issues/2218)
 
 ## Easy to manage
-- [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
-- [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
-- [ ] Role based access control
-   - [ ] User account integration with AAD
-- [ ] GPU scheduling with priority
-- [ ] Per job preemption choice
-- [ ] PAI everywhere
-   - [ ] Run PAI on an existing Kubernetes cluster
-- [ ] Support to allocate resources for VC by quantity instead of percentage
-- [ ] HA support for OpenPAI
-- [ ] Cluster auto maintainance
-- [ ] A complete story for storage supports
-- [ ] As a running service, we should not expose too much info to unknown users before login.
-- [ ] Machine auto-maintenance
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
+* Role based access control
+   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) User account integration with AAD
+* GPU scheduling with priority
+* Per job preemption choice
+* PAI everywhere
+   * Run PAI on an existing Kubernetes cluster
+* Support to allocate resources for VC by quantity instead of percentage
+* HA support for OpenPAI
+* Cluster auto maintainance
+* A complete story for storage supports
+* As a running service, we should not expose too much info to unknown users before login.
+* Machine auto-maintenance
 
 ## Easy to operate
-- [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
-- [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
-- [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
-- [ ] Aware and alert for low utilization jobs
-- [ ] Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127](https://github.com/Microsoft/pai/issues/2127)
-- [ ] GPU status summary
-- [ ] List all the GPUs' utilization for 1 machine 
-- [ ] As an ops, I need the capability to batch create/update/delete user accounts and share with users through their email. Related Issues: #2078, #2085, #921
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
+- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
+* Aware and alert for low utilization jobs
+* Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127](https://github.com/Microsoft/pai/issues/2127)
+* GPU status summary
+* List all the GPUs' utilization for 1 machine 
+* As an ops, I need the capability to batch create/update/delete user accounts and share with users through their email. Related Issues: #2078, #2085, #921
 
 ## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
-- [ ] End to end job event tracking/logging support
+* End to end job event tracking/logging support
 
 
