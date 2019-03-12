@@ -20,20 +20,20 @@ Our roadmap covers the following themes:
 ## Easy to use
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
-- [ ] Refine Job detail page 
+* Refine Job detail page 
   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
-  - [ ] Tensorboard direct link option in job page
-- [ ] Provide better documentation and best practices for users
-  - [ ] How to use NFS as PAI's storage
-  - [ ] As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
-  - [ ] best practices for checkpoint, so job could retry from the most recently progress
-- [ ] Job list view shows GPU and Task counts
-- [ ] A user home page to provide a concentrated view for all 'my' own related work.
-- [ ] PAIShare and Marketplace scenarios
-- [ ] As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
+  * Tensorboard direct link option in job page
+* Provide better documentation and best practices for users
+  * How to use NFS as PAI's storage
+  * As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
+  * best practices for checkpoint, so job could retry from the most recently progress
+*  Job list view shows GPU and Task counts
+*  A user home page to provide a concentrated view for all 'my' own related work.
+*  PAIShare and Marketplace scenarios
+*  As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
 
 ## Easy to debug
-- [ ] Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
+*  Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
   - [ ] Job debugging reservation when job failed due to users' error. [#2213](https://github.com/Microsoft/pai/issues/2213) @ydye
   - [ ] An option for user to decide whether to enable debugging reservation for the job or not. [#2214](https://github.com/Microsoft/pai/issues/2214) @ydye
   - [ ] Approach to collect the container information which is reserved for job debugging. [#2215](https://github.com/Microsoft/pai/issues/2215)
