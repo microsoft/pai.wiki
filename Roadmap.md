@@ -62,8 +62,9 @@ Our roadmap covers the following themes:
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
+* Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127]
 * Aware and alert for low utilization jobs
-* Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127](https://github.com/Microsoft/pai/issues/2127)
+(https://github.com/Microsoft/pai/issues/2127)
 * GPU status summary
 * List all the GPUs' utilization for 1 machine 
 * As an ops, I need the capability to batch create/update/delete user accounts and share with users through their email. Related Issues: #2078, #2085, #921
