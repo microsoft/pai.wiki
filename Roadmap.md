@@ -23,6 +23,7 @@ Our roadmap covers the following themes:
 * Refine Job detail page 
   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
   * Tensorboard direct link option in job page
+* Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
 * Provide better documentation and best practices for users
   * How to use NFS as PAI's storage
   * As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
