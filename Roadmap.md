@@ -70,6 +70,7 @@ Our roadmap covers the following themes:
 ## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
 * End to end job event tracking/logging support
+* Support running Job as (NNI) Experiencment with sub jobs
 * Easy to customized Webportal
 
 
