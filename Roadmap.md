@@ -70,5 +70,6 @@ Our roadmap covers the following themes:
 ## Better foundation
 In addition to the above themes, there are fundamental architecture improvements need to be taken to support all the great features and experiences: 
 * End to end job event tracking/logging support
+* Easy to customized Webportal
 
 
