@@ -46,16 +46,15 @@ Our roadmap covers the following themes:
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
 * Role based access control
    - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) User account integration with AAD
+* A complete story for storage supports
 * GPU scheduling with priority
 * Per job preemption choice
+* As a running service, we should not expose too much info to unknown users before login.
 * PAI everywhere
    * Run PAI on an existing Kubernetes cluster
 * Support to allocate resources for VC by quantity instead of percentage
 * HA support for OpenPAI
-* Cluster auto maintainance
-* A complete story for storage supports
-* As a running service, we should not expose too much info to unknown users before login.
-* Machine auto-maintenance
+* Cluster/Machine auto maintainance
 
 ## Easy to operate
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
