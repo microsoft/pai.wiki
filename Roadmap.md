@@ -47,6 +47,7 @@ Our roadmap covers the following themes:
 * Role based access control
    - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) User account integration with AAD
 * A complete story for storage supports
+* Persistent logs for jobs
 * GPU scheduling with priority
 * Per job preemption choice
 * As a running service, we should not expose too much info to unknown users before login.
