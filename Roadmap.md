@@ -23,15 +23,14 @@ Our roadmap covers the following themes:
 * Refine Job detail page 
   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
   * Tensorboard direct link option in job page
+* Provide better documentation and best practices for users about how to use NFS as PAI's storage
 * Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
-* Provide better documentation and best practices for users
-  * How to use NFS as PAI's storage
-  * As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
-  * best practices for checkpoint, so job could retry from the most recently progress
+* A user home page to provide a concentrated view for all 'my' own related work.
+* As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
 *  Job list view shows GPU and Task counts
-*  A user home page to provide a concentrated view for all 'my' own related work.
+* As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
+* Provide better documentation, examples and best practices for checkpoint, so job could retry from the most recently progress
 *  PAIShare and Marketplace scenarios
-*  As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
 
 ## Easy to debug
 *  Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
