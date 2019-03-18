@@ -52,7 +52,7 @@ Our roadmap covers the following themes:
 * A complete story for storage supports
 * Persistent logs for jobs
 * GPU scheduling with priority
-* Per job preemption choice
+* A complete story about VC bonus, (Per) job preemption choice.
 * As a running service, we should not expose too much info to unknown users before login.
 * PAI everywhere
    * Run PAI on an existing Kubernetes cluster
