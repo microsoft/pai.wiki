@@ -22,6 +22,7 @@ Our roadmap covers the following themes:
 - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 * Refine Job detail page 
   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
+  * Make left navigation tree items configurable for IT admins
   * Tensorboard direct link option in job page
 * Provide better documentation and best practices for users about how to use NFS as PAI's storage
 * Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
