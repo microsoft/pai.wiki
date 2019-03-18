@@ -28,7 +28,7 @@ Our roadmap covers the following themes:
 * Provide a better/easier experience for user to use HDFS as storage to maniculate data, codes and model.
 * Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
 * A user home page to provide a concentrated view for all 'my' own related work.
-* Simplified end-to-end workflows
+* [refine]Simplified end-to-end workflows
 * As a PAI user, I need to better understand how resources will/are/were allocated for my jobs, so that I know how to better compile my job scripts. Related Issues: #2062, #1943, #1989, #1777, #1819, #1904, #1995, #1968
 *  Job list view shows GPU and Task counts
 * As an ops, I need to know the best practice of using PAI VC, and better manageability on VC. Related issues: [#2073](https://github.com/Microsoft/pai/issues/2073), [#906](https://github.com/Microsoft/pai/issues/906)
