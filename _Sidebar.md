@@ -4,5 +4,5 @@
 * [Issue Tracking](https://github.com/Microsoft/pai/wiki/Issue-tracking)
 
 ### Samples and Resources
-* Simplified Job Workflow for OpenPAI + NFS deployment [Draft version](https://github.com/Microsoft/pai/wiki/Simplified-Job-Workflow-for-OpenPAI-with-NFS-deployment)
+* Simplified Job Submission for OpenPAI + NFS deployment [Draft version](https://github.com/Microsoft/pai/wiki/Simplified-Job-Submission-for-OpenPAI-with-NFS-deployment)
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
