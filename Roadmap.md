@@ -18,12 +18,12 @@ Our roadmap covers the following themes:
 
 
 ## Easy to use
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png)Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
+- [ ] Provide filters for jobs list page [#302](https://github.com/Microsoft/pai/issues/302) @Gerhut 
 * Refine Job detail page 
-  - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
+  - [ ] 1st round refine [#2211](https://github.com/Microsoft/pai/issues/2211) @sunqinzheng @qfyin 
   * Make left navigation tree items configurable for IT admins
   * Tensorboard direct link option in job page
+- [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 * Provide better admin set up guidance, user usage guide in the UI/command. Provide better documentation and best practices for admin and users about how to **use NFS as PAI's storage**
 * Provide a better/easier experience for user to use HDFS as storage to maniculate data, codes and model.
 * Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
@@ -37,18 +37,18 @@ Our roadmap covers the following themes:
 
 ## Easy to debug
 *  Better Job Debugging Experience for End Users [#2210](https://github.com/Microsoft/pai/issues/2210) @ydye
-    - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Job debugging reservation when job failed due to users' error. [#2213](https://github.com/Microsoft/pai/issues/2213) @ydye
-    - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) An option for user to decide whether to enable debugging reservation for the job or not. [#2214](https://github.com/Microsoft/pai/issues/2214) @ydye
+    - [ ] Job debugging reservation when job failed due to users' error. [#2213](https://github.com/Microsoft/pai/issues/2213) @ydye
+    - [ ] An option for user to decide whether to enable debugging reservation for the job or not. [#2214](https://github.com/Microsoft/pai/issues/2214) @ydye
     *  Approach to collect the container information which is reserved for job debugging. [#2215](https://github.com/Microsoft/pai/issues/2215)
     *  Display the debugging reservation status for job in webportal [#2216](https://github.com/Microsoft/pai/issues/2216)
     *  Approach to notify users when their jobs are in debugging reservation [#2217](https://github.com/Microsoft/pai/issues/2217)
     *  Provide detail information when the job container exits. [#2218](https://github.com/Microsoft/pai/issues/2218)
 
 ## Easy to manage
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
+- [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
+- [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
 * Role based access control
-   - [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) User account integration with AAD
+   - [ ] User account integration with AAD
 * A complete story for storage supports
 * Persistent logs for jobs
 * GPU scheduling with priority
@@ -61,9 +61,9 @@ Our roadmap covers the following themes:
 * Cluster/Machine auto maintainance
 
 ## Easy to operate
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
-- [ ] ![0.11.0 candidate](https://user-images.githubusercontent.com/39592018/54172248-6e7f0480-44b8-11e9-80fc-2a561c5013f4.png) Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
+- [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
+- [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
+- [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
 * Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127]
 * Aware and alert for low utilization jobs
 (https://github.com/Microsoft/pai/issues/2127)
