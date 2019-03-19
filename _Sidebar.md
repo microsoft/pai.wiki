@@ -3,5 +3,6 @@
 * [Iteration Plans](https://github.com/Microsoft/pai/wiki/Iteration-Plans)
 * [Issue Tracking](https://github.com/Microsoft/pai/wiki/Issue-tracking)
 
-### Resources
+### Samples and Resources
+* Simplified Job Workflow for OpenPAI + NFS deployment [Draft version](https://github.com/Microsoft/pai/wiki/Simplified-Job-Workflow-for-OpenPAI-with-NFS-deployment)
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
