@@ -48,7 +48,7 @@ Our roadmap covers the following themes:
 - [ ] Team wise storage management support [#2204](https://github.com/Microsoft/pai/issues/2204) @ydye @wangdian  
 - [ ] Backward compatible upgrading [#2212](https://github.com/Microsoft/pai/issues/2212) @hao1939
 * Role based access control
-   - [ ] User account integration with AAD
+   - [ ] User account integration with AAD [#1663](https://github.com/Microsoft/pai/issues/1663)
 * A complete story for storage supports
 * Persistent logs for jobs
 * GPU scheduling with priority
