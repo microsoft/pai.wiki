@@ -1,6 +1,6 @@
 ## April 2019 
-* [Iteration Plan](https://github.com/Microsoft/pai/issues/2372)
-* [Endgame](to be created)
+* [Mid April Iteration Plan](https://github.com/Microsoft/pai/issues/2372)
+* [Mid April Endgame](https://github.com/Microsoft/pai/issues/2381)
 
 ## March 2019 
 * [Iteration Plan](https://github.com/Microsoft/pai/issues/2207)
