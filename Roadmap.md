@@ -24,8 +24,14 @@ Our roadmap covers the following themes:
   * Make left navigation tree items configurable for IT admins
   * Tensorboard direct link option in job page
 - [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
-* Provide better admin set up guidance, user usage guide in the UI/command. Provide better documentation and best practices for admin and users about how to **use NFS as PAI's storage**
-* Provide a better/easier experience for user to use HDFS as storage to maniculate data, codes and model.
+* Improve user on board efficiency [#2349](https://github.com/Microsoft/pai/issues/2349):
+  * Provide better admin set up guidance, user usage guide in the UI/command. 
+  * Provide better documentation and best practices for admin and users about how to **use NFS as PAI's storage**
+  * data/code/model: NFS and HDFS usage in the portal
+      * Provide a better/easier experience for user to use HDFS as storage to maniculate data, codes and model.
+  * job submission: Clear and simple job workflow navigations
+  * experiment results: Simple and easy to find User Logs for experiments
+  * diagnostic: Clear and useful information for diagnostics (self-services)
 * Accurate Job Status, Failure Reason (Category), and useful Resolutions #2326
 * A user home page to provide a concentrated view for all 'my' own related work.
 * [refine]Simplified end-to-end workflows
