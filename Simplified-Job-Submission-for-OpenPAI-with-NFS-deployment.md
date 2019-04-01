@@ -56,3 +56,10 @@ _more details refer to [#2238](https://github.com/Microsoft/pai/issues/2238)_
 * Tensorflow r1.4.0 (Distributed) 
 * And, Simple NFS Job (with no pre-installed framework packages)
 ![image](https://user-images.githubusercontent.com/39592018/55313345-212ffa80-549a-11e9-930a-d33fbe1de6b3.png)
+
+All these 3 job templates had leverage the NFS set up in the first sections, which had bind a dedicated NFS storage to each user. The user can use:
+* the `/work` folder to save their own codes and model
+* the `/data` folder to upload their data, or use team shared data directly
+* the `/job` folder to save the job related information like logs and checkpoints.
+A sample command usage also been provided for each job template, user can customize their own command follow the sample. If this simplified job template does not match the user's need, they are always able to switch to the traditional job submission page by click on the **Advanced **button in the bottom right corner. 
+![image](https://user-images.githubusercontent.com/39592018/55315561-204d9780-549f-11e9-8f6b-12c8755b9ab7.png)
