@@ -2,4 +2,18 @@ As an open platform, OpenPAI has been designed to support user to use any storag
 
 The team wise NFS storage scenario sample implementation are composed with 2 plug-ins and a cmdline tool. You are able to enable them follow the OpenPAI plugin install guide.
 
+## Architect Diagram
 To be updated
+
+## How to
+
+### NFS Set up how-to
+
+### Job Submission Template Set up how-to
+1. Config the service-configuration.yaml according to https://github.com/Microsoft/pai/tree/master/contrib/submit-nfs-job#install with uri: https://gerhut.github.io/store/simple-nfs-job.js
+2. Restart webportal service
+3. Validate that there is a *Submit NFS Job* item in the plugin menu.
+
+![image](https://user-images.githubusercontent.com/39592018/55299950-f0cf6880-5467-11e9-9927-e9fbdcf43149.png)
+
+### Job Submission how-to
