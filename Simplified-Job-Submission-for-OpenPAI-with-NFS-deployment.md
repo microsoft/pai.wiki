@@ -16,4 +16,8 @@ To be updated
 
 ![image](https://user-images.githubusercontent.com/39592018/55299950-f0cf6880-5467-11e9-9927-e9fbdcf43149.png)
 
+4. The precondition for using the NFS job template is NFS storage has been set up to the OpenPAI deployment. If your Admin has not yet set this up, submission will be disabled.
+
+![image](https://user-images.githubusercontent.com/39592018/55300116-aac6d480-5468-11e9-99b2-096c9fef0545.png)
+
 ### Job Submission how-to
