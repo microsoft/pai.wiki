@@ -39,6 +39,7 @@ _more details refer to [#2204](https://github.com/Microsoft/pai/issues/2204)_
 4. Go to nfs server, check if /share/teamA/data and /share/teamA/users/user1 folder was created
 
 ### Job Submission Template Set up how-to
+_more details refer to [#2238](https://github.com/Microsoft/pai/issues/2238)_
 1. Config the service-configuration.yaml according to https://github.com/Microsoft/pai/tree/master/contrib/submit-nfs-job#install with uri: https://gerhut.github.io/store/simple-nfs-job.js
 2. Restart webportal service
 3. Validate that there is a *Submit NFS Job* item in the plugin menu.
