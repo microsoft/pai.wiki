@@ -10,6 +10,10 @@ The team wise NFS storage scenario sample implementation are composed with 2 plu
 Each team can use their own storage, which makes the data more isolated managed per project/team. Another advantage brings by this storage isolation is: one stoage pressure won't affect the other storage, which brings more stability to the entire OpenPAI deployment.
 ![image](https://user-images.githubusercontent.com/39592018/55301599-0e083500-5470-11e9-9d47-5e0cd076099d.png)
 
+After per team NFS set up, if user use the NFS submission job template, they will be by default bind with the work/data/job folders.
+![image](https://user-images.githubusercontent.com/39592018/55301731-9edf1080-5470-11e9-87c8-ae6089e3c023.png)
+
+
 ## How to
 
 ### NFS Set up how-to
