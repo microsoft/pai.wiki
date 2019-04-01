@@ -52,7 +52,7 @@ _more details refer to [#2238](https://github.com/Microsoft/pai/issues/2238)_
 
 ### Job Submission how-to
 3 out of box sample job types are supported in the Submit NFS Job plugin:
--Tensorflow r1.4.0 (Single node) 
--Tensorflow r1.4.0 (Distributed) 
--And, Simple NFS Job (with no pre-installed framework packages)
+* Tensorflow r1.4.0 (Single node) 
+* Tensorflow r1.4.0 (Distributed) 
+* And, Simple NFS Job (with no pre-installed framework packages)
 ![image](https://user-images.githubusercontent.com/39592018/55313345-212ffa80-549a-11e9-930a-d33fbe1de6b3.png)
