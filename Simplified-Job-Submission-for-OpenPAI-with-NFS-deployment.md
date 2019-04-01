@@ -57,7 +57,7 @@ _more details refer to [#2238](https://github.com/Microsoft/pai/issues/2238)_
 * And, Simple NFS Job (with no pre-installed framework packages)
 ![image](https://user-images.githubusercontent.com/39592018/55313345-212ffa80-549a-11e9-930a-d33fbe1de6b3.png)
 
-All these 3 job templates had leverage the NFS set up in the first sections, which had bind a dedicated NFS storage to each user. The user can use:
+All these 3 job templates had leverage the NFS set up in the first sections, which had bind a dedicated NFS storage to each user. When writing the command for running jobs, user can make the assumption that they can directly work with the following 3 folders as if they are working with the NFS dedicated folder:
 * the `/work` folder to save their own codes and model
 * the `/data` folder to upload their data, or use team shared data directly
 * the `/job` folder to save the job related information like logs and checkpoints.
