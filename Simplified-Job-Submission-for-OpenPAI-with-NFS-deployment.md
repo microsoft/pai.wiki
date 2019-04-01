@@ -17,6 +17,26 @@ After per team NFS set up, if user use the NFS submission job template, they wil
 ## How to
 
 ### NFS Set up how-to
+_more details refer to [#2204](https://github.com/Microsoft/pai/issues/2204)_
+
+**Prerequisites**:
+* Set up nfs server, e.g: 10.0.0.1:/share/teamA with settings: (rw, sync, no_root_squash)
+* Start PAI dev-box
+
+**Steps**:
+1. In dev-box, go to pai/contrib/storage_plugin, install jsonschema
+
+`pip install jsonschema`
+
+2. Create server config:
+
+`python storagectl.py server set teamA 10.0.0.1 /share/teamA --sharedfolders data --privatefolders users`
+
+3. Create user config:
+
+`python storagectl.py user setdefault user1 teamA`
+
+4. Go to nfs server, check if /share/teamA/data and /share/teamA/users/user1 folder was created
 
 ### Job Submission Template Set up how-to
 1. Config the service-configuration.yaml according to https://github.com/Microsoft/pai/tree/master/contrib/submit-nfs-job#install with uri: https://gerhut.github.io/store/simple-nfs-job.js
