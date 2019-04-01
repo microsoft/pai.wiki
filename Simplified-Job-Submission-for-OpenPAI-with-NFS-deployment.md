@@ -2,8 +2,13 @@ As an open platform, OpenPAI has been designed to support user to use any storag
 
 The team wise NFS storage scenario sample implementation are composed with 2 plug-ins and a cmdline tool. You are able to enable them follow the OpenPAI plugin install guide.
 
-## Architect Diagram
-To be updated
+## User Scenario and Architect Diagram
+* PAI supports to set up multiple NFS as storage;
+* PAI admin can set up users default and accessible storage;
+* Storage between different teams can be isolated through settings;
+
+Each team can use their own storage, which makes the data more isolated managed per project/team. Another advantage brings by this storage isolation is: one stoage pressure won't affect the other storage, which brings more stability to the entire OpenPAI deployment.
+![image](https://user-images.githubusercontent.com/39592018/55301599-0e083500-5470-11e9-9d47-5e0cd076099d.png)
 
 ## How to
 
