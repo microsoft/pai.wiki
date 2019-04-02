@@ -5,5 +5,5 @@
 
 ### Samples and Resources
 * [Simplified Job Submission for OpenPAI + NFS deployment](https://github.com/Microsoft/pai/wiki/Simplified-Job-Submission-for-OpenPAI-with-NFS-deployment)
-* [External Storage: Azure Blob](https://github.com/Microsoft/pai/wiki/Azure-Blob.md)
+* [External Storage: Azure Blob](https://github.com/Microsoft/pai/wiki/Azure-Blob)
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
