@@ -1,0 +1,1 @@
+If there are any questions or concerns about this wiki, please open [OpenPAI Issue](https://github.com/Microsoft/pai/issues/new?template=bug-report.md) directly.
