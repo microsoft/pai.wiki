@@ -66,7 +66,7 @@ Our roadmap covers the following themes:
 * Cluster/Machine auto maintainance
 
 ## Easy to operate
-- [ ] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
+- [X] Detect and alert for unhealthy GPU [#2192](https://github.com/Microsoft/pai/issues/2192) @mzmssg @xudifsd 
 - [ ] Provide the ability to query all the jobs in a Node in PAI Web Portal [#2128](https://github.com/Microsoft/pai/issues/2128) @xudifsd
 - [ ] Display resource utility per vc/queue metrics in grafana [#2208](https://github.com/Microsoft/pai/issues/2208) @xudifsd
 * Ability to generate reports for cluster/vc/resources/users/jobs usage [#2127]
