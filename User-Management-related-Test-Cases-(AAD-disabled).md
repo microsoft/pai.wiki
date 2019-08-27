@@ -11,7 +11,7 @@
 * Use the admin account to update the user's password
   * Check if the password is changed successfully 
 * Use the admin account to delete the user
-  * Check if the user is been deleted
+  * Check if the user is deleted
 
 ## 3. VC access management
 * Check admin user can submit job to any VC
