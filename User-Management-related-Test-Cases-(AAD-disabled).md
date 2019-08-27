@@ -10,7 +10,7 @@
   * Check the user can change his own password
 * Use the admin account to update the user's password
   * Check if the password is changed successfully 
-* Use the admin account to delete the user's password
+* Use the admin account to delete the user
   * Check if the user is been deleted
 
 ## 3. VC access management
