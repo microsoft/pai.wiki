@@ -10,3 +10,4 @@
 
 ### Test Cases
 * [User Management (AAD-disabled)](https://github.com/microsoft/pai/wiki/User-Management-related-Test-Cases-(AAD-disabled))
+* [TensorBoard](https://github.com/microsoft/pai/wiki/TensorBoard)
