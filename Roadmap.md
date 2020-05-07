@@ -24,7 +24,7 @@ Our roadmap covers the following themes:
   * Tensorboard direct link option in job page
 * Make left navigation tree items configurable for IT admins
 
-- [ ] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
+- [X] Instead of setting the GPU/memory/core manually and separately, PAI expose simple SKUs that are available in this PAI instance for user to select [#2062](https://github.com/Microsoft/pai/issues/2062) @debuggy @qfyin 
 * Improve user on board efficiency [#2349](https://github.com/Microsoft/pai/issues/2349):
   * Provide better admin set up guidance, user usage guide in the UI/command. 
   * Provide better documentation and best practices for admin and users about how to **use NFS as PAI's storage**
