@@ -3,6 +3,7 @@ We typically look out 6 to 12 months and establish topics we want to work on. As
 
 We describe some initiatives as "investigations" which means our goal in the next few months is to better understand the problem and potential solutions before scheduling actual feature work. Once an investigation is done, we will update our plan, either deferring the initiative or committing to it. 
 
+The up to date backlog is tracking in the [Backlog issue](https://github.com/microsoft/pai/issues/4512).
 Iteration plans can be found --> [Iteration Plans](https://github.com/Microsoft/pai/wiki/Iteration-Plans).
 
 As always, we will listen to your feedback and adapt our plans if needed.
