@@ -1,4 +1,10 @@
-## Mar-Apirl 2020 
+## July-Aug 2020 
+* [Iteration and Endgame Plan](https://github.com/microsoft/pai/issues/4642)
+
+## June-July 2020 
+* [Iteration and Endgame Plan](https://github.com/microsoft/pai/issues/4575)
+
+## Mar-May 2020 
 * [Iteration and Endgame Plan](https://github.com/microsoft/pai/issues/4225)
 
 ## Feb 2020, 0.17.0 Pure K8S Beta Pre-release 
