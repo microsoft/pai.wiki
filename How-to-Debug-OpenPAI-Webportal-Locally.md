@@ -1,5 +1,3 @@
-# How to Debug OpenPAI Webportal Locally
-
 This document is about how to debug OpenPAI Webportal locally.
 
 ## Set Up Environment
