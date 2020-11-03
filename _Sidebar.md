@@ -6,6 +6,6 @@
 
 ### Contributing
 * Developer handbook
-  * [How to Debug OpenPAI Webportal Locally](https://github.com/microsoft/pai/wiki/How-to-Debug-OpenPAI-Webportal-Locally)
+  * [Webportal local debugging](https://github.com/microsoft/pai/wiki/How-to-Debug-OpenPAI-Webportal-Locally)
 ### Resources
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
