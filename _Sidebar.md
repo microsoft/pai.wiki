@@ -5,7 +5,7 @@
 * [CI & CD](https://github.com/microsoft/pai/wiki/CI-&-CD)
 
 ### Contributing
-* [How to Contribute](to be added)
-
+* Developer handbook
+  * [How to Debug OpenPAI Webportal Locally](https://github.com/microsoft/pai/wiki/How-to-Debug-OpenPAI-Webportal-Locally)
 ### Resources
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
