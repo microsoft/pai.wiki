@@ -47,7 +47,7 @@ If the code is successfully built, you can visit the local webportal throw `http
 
 You code changes should pass our CI first before it is merged into the codebase. One important CI issue related with webportal is: You should make sure your changes are linted.
 
-We use [eslint](https://eslint.org/docs/user-guide/getting-started) with [standard config](https://github.com/standard/eslint-config-standard) as linter and [prettier](https://prettier.io/docs/en/index.html) as code formatter. Pleae refer to [eslint config file](./.eslintrc.js) and [prettier config file](./prettier.config.js) for details. 
+We use [eslint](https://eslint.org/docs/user-guide/getting-started) with [standard config](https://github.com/standard/eslint-config-standard) as linter and [prettier](https://prettier.io/docs/en/index.html) as code formatter. Pleae refer to [eslint config file](https://github.com/microsoft/pai/blob/master/src/webportal/.eslintrc.js) and [prettier config file](https://github.com/microsoft/pai/blob/master/src/webportal/prettier.config.js) for details. 
 
 Make sure to run `yarn lint` command every time before submit the PR, and resolve all the errors and warnings. Otherwise it will break the CI.
 
