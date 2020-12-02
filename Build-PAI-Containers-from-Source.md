@@ -1,4 +1,4 @@
-This document describes how to build PAI containers from source and deploy the newly-built image. You can change the source code, and apply the code change to your cluster by following these steps.
+This document describes how to build PAI containers from source and deploy the newly-built images. You can change the source code, and apply the code change to your cluster by following these steps.
 
 ### Prepare the Config in a Dev-box Container
 
