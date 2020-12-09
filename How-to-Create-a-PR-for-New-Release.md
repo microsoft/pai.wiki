@@ -5,7 +5,7 @@ When new version is going to be released, the following contents need to updated
   - release note link
 * `RELEASE_NOTE.md`
   - add release note for new release
-* version/PAI.VERSION
+* `version/PAI.VERSION`
   - version name
 * `docs/manual/cluster-admin/installation-guide.md`
   - branch_name
