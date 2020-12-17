@@ -10,5 +10,6 @@
   * [Build PAI Containers from Source](https://github.com/microsoft/pai/wiki/Build-PAI-Containers-from-Source)
   * [Webportal local debugging](https://github.com/microsoft/pai/wiki/How-to-Debug-OpenPAI-Webportal-Locally)
   * [How to Create a PR for New Release](https://github.com/microsoft/pai/wiki/How-to-Create-a-PR-for-New-Release)
+  * [Responsive Design Principles](https://github.com/microsoft/pai/wiki/Responsive-Design-Principles)
 ### Resources
 * [Useful references](https://github.com/Microsoft/pai/wiki/Resources)
