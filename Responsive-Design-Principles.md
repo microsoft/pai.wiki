@@ -1,7 +1,7 @@
 ### Test Scenarios
 - Common Desktop (1920*1080)
 - High resolution (usually 2k-4k) high size of text (200%).
-  > How to understand the size of text? e.g. if 1920*1200 screen has 200%, you could consider it as 810*600 resolution approximately.
+  > How to understand the size of text? e.g. if 1920 * 1200 screen has 200%, you could consider it as 810 * 600 resolution approximately.
 
 - Laptop (surface book)
 - Mobile Device (low priority)
