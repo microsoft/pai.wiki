@@ -3,7 +3,7 @@
 - High resolution (usually 2k-4k) high size of text (200%).
   > How to understand the size of text? e.g. if 1920 * 1200 screen has 200%, you could consider it as 810 * 600 resolution approximately.
 
-- Laptop (surface book)
+- Laptop (surface book) 3000*2000 with 200% == 1500*1000 (remove top and bottom space) => 1500*750
 - Mobile Device (low priority)
 
 ### Design principles
