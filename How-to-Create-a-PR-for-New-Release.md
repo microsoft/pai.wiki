@@ -16,6 +16,10 @@ When new version is going to be released, the following contents need to updated
 * `contrib/kubespray/config/config.yaml`
   - docker_image_tag 
 
+If openpai-runtime is modified, the following file should be modified:
+
+* `src/openpai-runtime/build/openpai-runtime.k8s.dockerfile`
+  - docker_image_tag
 
 If the PR is for the release branch, the following files also need modification:
 
