@@ -25,8 +25,8 @@ If the PR is for the release branch, the following files also need modification:
 
 * `src/marketplace-restserver/deploy/marketplace-restserver.yaml.template`
   - image tag
-* `src/marketplace-webportal/deploy/marketplace-webportal.yaml.template`
-  - image tag
+* (optional)`src/marketplace-webportal/deploy/marketplace-webportal.yaml.template`
+  - image tag)
 
 
  You can refer to [PR for release v1.4.0](https://github.com/microsoft/pai/pull/5133/files#diff-b335630551682c19a781afebcf4d07bf978fb1f8ac04c6bf87428ed5106870f5R6) for part of the information. 
